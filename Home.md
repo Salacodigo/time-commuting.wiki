@@ -1,6 +1,6 @@
 # Welcome to the time-commuting wiki!
 
-This project consist in calculate how much time you use to commute to work per day.
+This project allows you calculate how much time you use to commute to work per day.
 
 As a main result, we have that time multiplied by the number of days the user enter as input.
 
